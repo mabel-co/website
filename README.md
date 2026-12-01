@@ -37,8 +37,7 @@ make clean     # remove dist/, node_modules/, .astro/
 ## Deployment
 
 Merge to `main` builds and publishes via GitHub Pages
-(`.github/workflows/deploy-pages.yml`). The custom domain is pinned by
-No custom domain is used; `astro.config.mjs` sets
+(`.github/workflows/deploy-pages.yml`). No custom domain is used; `astro.config.mjs` sets
 `site: 'https://mabel-co.github.io/website'` and `base: '/website'` so canonical and
 Open Graph URLs resolve at the Pages path.
 
