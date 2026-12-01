@@ -2,6 +2,7 @@
   "name": "assurer-website",
   "type": "module",
   "version": "0.1.0",
+  "license": "UNLICENSED",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

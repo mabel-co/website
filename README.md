@@ -8,7 +8,8 @@
 > feedback on, not for production or compliance use. There is **no guarantee
 > that anything here is correct or complete, and no liability is accepted**
 > for its use. Nothing here is professional, compliance, or legal advice.
-> The licence terms (including warranty disclaimers) apply in full.
+> No licence is granted to this source; it is published for transparency, and
+> all rights are reserved.
 
 Static site for the Assurer organisation — "Real-time AI assurance
 for financial services." An Astro static build, served from **GitHub Pages** at
